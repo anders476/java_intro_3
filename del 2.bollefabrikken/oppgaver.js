@@ -50,7 +50,10 @@ function oppdaterSkjerm() {
 //
 // Sjekk: Tallet under bollen øker ved hvert klikk.
 
-
+bolleKnapp.addEventListener("click", function () {
+boller = boller + 1;
+oppdaterSkjerm()
+});
 
 // ---------- Oppgave 2: Kjøp en bakerlærling ----------
 // Eksempel:
@@ -70,8 +73,16 @@ function oppdaterSkjerm() {
 //
 // Sjekk: Med 12 boller kan du kjøpe én baker og har 2 boller igjen.
 
-
-
+kjopBakerKnapp.addEventListener("click", function () {
+  if (boller >= bakerPris) {
+    boller = boller - bakerPris;
+    bakere = bakere + 1;
+    melding.textContent = "du kjøpte en baker!";
+    oppdaterSkjerm();
+  } else {
+    melding.textContent = "du har ikke nok boller.";
+  }
+});
 
 // ---------- Oppgave 3: Bakerne jobber for deg ----------
 // setInterval kjører koden inni på nytt og på nytt, her hvert sekund (1000 ms).
@@ -87,6 +98,10 @@ function oppdaterSkjerm() {
 //
 // Sjekk: Kjøp en baker og vent. Tallet øker med 1 hvert sekund.
 
+setInterval(function () {
+  boller = boller + regnPerSekund();
+  oppdaterSkjerm();
+}, 1000);
 
 // =====================================================
 //  Ekstra
@@ -98,7 +113,16 @@ function oppdaterSkjerm() {
 //
 // Sjekk: 2 bakere og 1 ovn gir 7 boller per sekund.
 
-
+kjopOvnKnapp.addEventListener("click", function () {
+  if (boller >= ovnPris) {
+    boller = boller - ovnPris;
+    ovner = ovner + 1;
+    melding.textContent = "Du kjøpte en steinovn!";
+    oppdaterSkjerm();
+  } else {
+    melding.textContent = "Du har ikke nok boller.";
+  }
+});
 
 
 // ---------- Oppgave 5: Meldinger og eget preg ----------

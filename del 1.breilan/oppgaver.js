@@ -213,7 +213,13 @@ hilsKnapp.addEventListener("click", function () {
 // c) Legg til «Rocket League» på samme måte.
 
 
-
+const spillListe = document.getElementById("spill");
+const li = document.createElement("li");
+li.textContent = "Minecraft";
+spillListe.appendChild(li);
+const li2 = document.createElement("li");
+li2.textContent = "Rocket League";
+spillListe.appendChild(li2);
 
 // ---------- Oppgave 10: Lister med en løkke ----------
 // Her setter du sammen oppgave 9 og for-løkken. Løkka lager ett <li> per spill.
@@ -233,3 +239,16 @@ hilsKnapp.addEventListener("click", function () {
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
 
 
+const antallLag = document.getElementById("antallLag");
+const lagListe = document.getElementById("lag");
+for (let i = 0; i<spill.length; i++) {
+    const li = document.createElement("li");
+    li.textContent = spill[i];
+    spillListe.appendChild(li);
+}
+for (let i = 0; i < lag.length; i++) {
+    const li = document.createElement("li");
+    li.textContent = lag[i];
+    lagListe.appendChild(li);
+}
+antallLag.textContent = lag.length + " lag er påmeldt";

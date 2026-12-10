@@ -6,40 +6,40 @@ Skriv korte svar under hvert punkt. Én til tre setninger holder.
 
 **Hvilke oppgaver ble du ferdig med?**
 
-> _Skriv svaret ditt her._
+> alle
 
 **Hva er DOM? Forklar med egne ord.**
 
-> _Skriv svaret ditt her._
+> man bruker dom til å hente id fra feks html og få det in i java. det kan bli brukt til å omskape strukturen i koden og hente frem vise deler av kode.
 
 **Hvordan vet koden din at en knapp er trykket?**
 
-> _Skriv svaret ditt her._
+> med hjelp av dom og click function
 
 ## Del 2 – Bollefabrikken
 
 **Hvilke oppgaver ble du ferdig med?**
 
-> _Skriv svaret ditt her._
+> 4/5
 
 **Hva gjør `setInterval`?**
 
-> _Skriv svaret ditt her._
+> det er som en for loop men med en utvalgdt tid imellom hver loop
 
 **Hvorfor er det lurt å ha én funksjon (`oppdaterSkjerm`) som oppdaterer skjermen?**
 
-> _Skriv svaret ditt her._
+> det kan skape en brukbar kode som kan bli gjenbrukt.
 
 ## Til slutt
 
 **Hvilken del av koden er du mest fornøyd med, og hvorfor?**
 
-> _Skriv svaret ditt her._
+> det er ikke en spesifikk del av koden som jeg er fornøyd med. brukte AI som assistent når jeg virkelig ikke viste hva å gjøre. jeg sjønner hva oppgaven vil men simple deler av koden kan jeg enda ikke språket til. det jeg var mest fornøyd med nå var at jeg ikke trengte å gjøre oppgaven hjemme pågrunn av en mer rutinert instilling.
 
 **Hva var vanskeligst, og hvordan løste du det?**
 
-> _Skriv svaret ditt her._
+> ligger på oppgave 6 ville bare ikke funke som jeg ville
 
 **Hva gjorde du for å gjøre nettsiden eller spillet lett å bruke? (for eksempel tydelige tekster eller meldinger til brukeren)**
 
-> _Skriv svaret ditt her._
+> gjorde oppgavene som ble bedt om. er ikke dette det som oppgave handler om?
